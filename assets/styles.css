@@ -1,13 +1,12 @@
 :root {
-  --bg: #0a0d12;
-  --bg-soft: #121825;
-  --panel: rgba(14, 20, 31, 0.82);
-  --panel-strong: rgba(16, 25, 39, 0.94);
-  --text: #eff3f8;
-  --muted: #a4b1c4;
-  --gold: #f3b84a;
-  --coral: #ff6f4d;
-  --cyan: #57d6da;
+  --bg: #080d16;
+  --bg-soft: #101a2a;
+  --panel: rgba(12, 19, 31, 0.86);
+  --panel-strong: rgba(15, 25, 41, 0.96);
+  --text: #f5f8fc;
+  --muted: #aebbd0;
+  --light-blue: #91caff;
+  --cyan: #91caff;
   --line: rgba(255, 255, 255, 0.11);
   --shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
 }
@@ -23,12 +22,12 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  font-family: "Manrope", sans-serif;
+  font-family: "DM Sans", sans-serif;
   color: var(--text);
   background:
-    radial-gradient(circle at top left, rgba(255, 111, 77, 0.25), transparent 34%),
-    radial-gradient(circle at top right, rgba(87, 214, 218, 0.22), transparent 30%),
-    linear-gradient(160deg, #05070a 0%, #0c1118 48%, #111b29 100%);
+    radial-gradient(circle at top left, rgba(145, 202, 255, 0.16), transparent 34%),
+    radial-gradient(circle at top right, rgba(91, 145, 208, 0.15), transparent 30%),
+    linear-gradient(160deg, #05070b 0%, #0a111d 48%, #111d30 100%);
 }
 
 body::before {
@@ -74,7 +73,7 @@ body::before {
 
 .brand {
   color: var(--text);
-  font-family: "Bebas Neue", sans-serif;
+  font-family: "Syne", sans-serif;
   letter-spacing: 0.08em;
   font-size: 1.55rem;
 }
@@ -121,7 +120,7 @@ body::before {
 .eyebrow,
 .card-label,
 .panel-kicker {
-  color: var(--gold);
+  color: var(--light-blue);
   font-size: 0.78rem;
   font-weight: 800;
 }
@@ -136,13 +135,13 @@ h3 {
 h1 {
   max-width: 11ch;
   margin-top: 0.6rem;
-  font-family: "Bebas Neue", sans-serif;
+  font-family: "Syne", sans-serif;
   font-size: clamp(3.6rem, 12vw, 8.6rem);
   letter-spacing: 0.02em;
 }
 
 h2 {
-  font-family: "Bebas Neue", sans-serif;
+  font-family: "Syne", sans-serif;
   font-size: clamp(2rem, 4vw, 3rem);
   letter-spacing: 0.04em;
 }
@@ -181,7 +180,7 @@ h3 {
 
 .button-primary {
   color: #101319;
-  background: linear-gradient(135deg, var(--gold), #ffd67b);
+  background: linear-gradient(135deg, var(--light-blue), #d5eaff);
 }
 
 .button-secondary {
@@ -224,7 +223,7 @@ h3 {
 
 .music-card {
   background:
-    linear-gradient(145deg, rgba(255, 111, 77, 0.18), rgba(13, 19, 28, 0.94)),
+    linear-gradient(145deg, rgba(145, 202, 255, 0.16), rgba(13, 19, 28, 0.94)),
     var(--panel-strong);
 }
 
@@ -266,7 +265,7 @@ h3 {
   min-height: 200px;
   margin-top: 0;
   background:
-    linear-gradient(145deg, rgba(243, 184, 74, 0.16), rgba(87, 214, 218, 0.1)),
+    linear-gradient(145deg, rgba(145, 202, 255, 0.15), rgba(91, 145, 208, 0.1)),
     linear-gradient(135deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.01));
 }
 
@@ -395,8 +394,8 @@ h3 {
 #tab-singles:checked ~ .tab-controls label[for="tab-singles"],
 #tab-live:checked ~ .tab-controls label[for="tab-live"] {
   color: var(--text);
-  background: linear-gradient(135deg, rgba(243, 184, 74, 0.16), rgba(255, 255, 255, 0.08));
-  border-color: rgba(243, 184, 74, 0.4);
+  background: linear-gradient(135deg, rgba(145, 202, 255, 0.18), rgba(255, 255, 255, 0.08));
+  border-color: rgba(145, 202, 255, 0.45);
 }
 
 .track-list {
@@ -491,7 +490,7 @@ h3 {
 }
 
 .contact-details a {
-  color: #6495ed;
+  color: var(--light-blue);
 }
 
 .about-image {
@@ -505,9 +504,9 @@ h3 {
 }
 
 .stat-number {
-  font-family: "Bebas Neue", sans-serif;
+  font-family: "Syne", sans-serif;
   font-size: 3rem;
-  color: var(--gold);
+  color: var(--light-blue);
   letter-spacing: 0.06em;
 }
 
